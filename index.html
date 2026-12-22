@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Katalog Sewa Mobil 2027 - GantengnyaJatim Malang</title>
-<meta name="description" content="Sewa mobil dengan driver dan lepas kunci di Malang. Lihat harga per hari dan pesan langsung lewat WhatsApp.">
-<meta property="og:title" content="Katalog Sewa Mobil 2027 - GantengnyaJatim">
-<meta property="og:description" content="Sewa mobil + driver dan lepas kunci area Malang. Pesan langsung lewat WhatsApp.">
+<title>Katalog Sewa Mobil dan Paket Wisata 2027 - GantengnyaJatim Malang</title>
+<meta name="description" content="Sewa mobil dengan driver, lepas kunci, dan paket wisata dari Malang. Lihat harga per hari dan pesan langsung lewat WhatsApp.">
+<meta property="og:title" content="Katalog Sewa Mobil dan Paket Wisata 2027 - GantengnyaJatim">
+<meta property="og:description" content="Sewa mobil + driver, lepas kunci, dan paket wisata dari Malang. Pesan langsung lewat WhatsApp.">
 <meta property="og:image" content="foto/zenix_q.webp">
 <meta name="theme-color" content="#141414">
 <link rel="icon" href="logo.png">
@@ -18,7 +18,35 @@
 body{font-family:Lato,system-ui,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 header{background:var(--ink);color:#fff;padding:18px 20px 0;position:sticky;top:0;z-index:5}
-.brand{display:flex;align-items:center;gap:12px;max-width:1080px;margin:0 auto}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1080px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.menu{color:#fff;text-decoration:none;font-weight:700;font-size:12px;border:1px solid #3a3a3a;padding:10px 12px;white-space:nowrap}
+.menu:hover{border-color:var(--gold)}
+.di-beranda .menu,.di-beranda nav,.di-beranda .fab{display:none}
+.di-beranda header{padding-bottom:18px}
+.di-beranda{background:var(--ink)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#beranda{position:relative;color:#fff}
+.gunung{position:absolute;top:0;left:50%;width:100vw;transform:translateX(-50%);height:270px}
+.buka{position:relative;padding:16px 8px 56px}
+.buka h1{font-size:clamp(36px,10vw,68px);text-wrap:balance}
+.buka .lead{color:#EEE9E0;font-weight:400;max-width:420px}
+.pilihan{position:relative;display:grid;gap:12px}
+.pilih{position:relative;display:flex;align-items:center;min-height:148px;background:var(--ivory);color:var(--ink);text-decoration:none;overflow:hidden;border-bottom:3px solid var(--gold)}
+.pilih .teks{position:relative;z-index:1;width:58%;padding:16px 0 16px 18px;display:flex;flex-direction:column;gap:4px}
+.pilih strong{font-family:"DM Serif Display",serif;font-weight:400;font-size:25px;line-height:1.1}
+.pilih .ket{color:var(--muted);font-size:13px;line-height:1.35}
+.pilih .mulai{font-size:13px}.pilih .mulai b{font-size:15px}
+.pilih .lihat{font-weight:700;font-size:13px;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px;margin-top:3px}
+.pilih img{position:absolute;right:-26px;top:50%;width:min(52%,250px);transform:translateY(-50%);transition:transform .35s ease-out}
+.pilih:hover img{transform:translate(-8px,-50%)}
+.di-beranda .contact{border-top:1px solid #3a3a3a;padding-left:8px;padding-right:8px}
+@media(min-width:860px){.gunung{height:350px}.buka{padding:20px 0 84px}
+.pilihan{grid-template-columns:repeat(3,1fr);gap:16px}
+.pilih{flex-direction:column-reverse;align-items:stretch;justify-content:flex-end}
+.pilih .teks{width:auto;padding:4px 24px 24px;gap:7px}.pilih strong{font-size:31px}.pilih .ket{font-size:14.5px;min-height:2.7em}.pilih .mulai b{font-size:18px}
+.pilih img{position:static;width:100%;height:190px;object-fit:contain;padding:22px 18px 6px;transform:none}.pilih:hover img{transform:translateX(-8px)}}
+@media(prefers-reduced-motion:reduce){.pilih img{transition:none}}
 .brand img{width:38px;height:38px}
 .brand b{font-size:11px;letter-spacing:.22em;display:block}
 .brand small{color:#C9C4BB;font-weight:300;font-size:12px}
@@ -84,14 +112,42 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:26px 0}
 @media(min-width:700px){.hero{display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:10px;padding:46px 40px 30px;margin:0}.hero img{grid-row:1/5;grid-column:2;margin:0}main{padding:24px 24px 120px}}
 </style>
 </head>
-<body>
+<body class="di-beranda">
 <header>
-  <div class="brand"><img src="logo.png" alt=""><div><b>PT. GANTENGNYAJATIM GROUP INDONESIA</b><small>Melayani melebihi harapan</small></div></div>
-  <nav><button data-t="driver" class="on">Mobil + Driver</button><button data-t="lepas-kunci">Lepas Kunci</button><button data-t="paket-wisata">Paket Wisata</button></nav>
+  <div class="brand"><a class="logo" href="#beranda" aria-label="Ke halaman pembuka"><img src="logo.png" alt=""><span><b>PT. GANTENGNYAJATIM GROUP INDONESIA</b><small>Melayani melebihi harapan</small></span></a><a class="menu" href="#beranda">Beranda</a></div>
+  <nav><button data-t="driver">Mobil + Driver</button><button data-t="lepas-kunci">Lepas Kunci</button><button data-t="paket-wisata">Paket Wisata</button></nav>
 </header>
 <main>
 
-  <section id="driver" class="tab on">
+  <section id="beranda" class="tab on">
+    <svg class="gunung" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs><linearGradient id="fajar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141414"/><stop offset=".62" stop-color="#4a3a24"/><stop offset="1" stop-color="#B08D57"/></linearGradient></defs>
+      <rect width="1440" height="420" fill="url(#fajar)"/>
+      <path fill="#57452c" d="M0 300 L150 262 L300 282 L470 236 L620 250 L760 190 L850 142 L884 150 L912 140 L1010 200 L1140 246 L1290 226 L1440 262 V420 H0Z"/>
+      <path fill="#33291b" d="M0 336 L180 318 L380 330 L560 312 L668 250 L700 232 L752 232 L786 252 L880 318 L950 322 L1040 262 L1078 244 L1112 246 L1206 322 L1440 306 V420 H0Z"/>
+      <path fill="#141414" d="M0 378 C200 350 380 372 600 362 S1000 376 1180 358 S1380 366 1440 356 V420 H0Z"/>
+    </svg>
+    <div class="buka">
+      <h1>Mau pergi<br>ke mana?</h1>
+      <p class="lead">Sewa mobil dan paket wisata dari Malang. Pilih katalognya, lalu pesan lewat WhatsApp.</p>
+    </div>
+    <div class="pilihan">
+      <a class="pilih" href="#driver">
+        <span class="teks"><strong>Mobil + Driver</strong><span class="ket">18 pilihan mobil, sudah dengan driver dan BBM</span><span class="mulai">Mulai <b>Rp 600.000</b> / hari</span><span class="lihat">Lihat katalog</span></span>
+        <img src="foto/zenix_q.webp" alt="">
+      </a>
+      <a class="pilih" href="#lepas-kunci">
+        <span class="teks"><strong>Lepas Kunci</strong><span class="ket">9 pilihan mobil untuk disetir sendiri</span><span class="mulai">Mulai <b>Rp 275.000</b> / hari</span><span class="lihat">Lihat katalog</span></span>
+        <img src="foto/rush.webp" alt="">
+      </a>
+      <a class="pilih" href="#paket-wisata">
+        <span class="teks"><strong>Paket Wisata</strong><span class="ket">8 paket: Malang, Bromo, Jogja, ziarah wali</span><span class="mulai">Mulai <b>Rp 165.000</b> / orang</span><span class="lihat">Lihat katalog</span></span>
+        <img src="foto/premio.webp" alt="">
+      </a>
+    </div>
+  </section>
+
+  <section id="driver" class="tab">
     <div class="hero">
       <p class="eyebrow">Katalog 2027</p>
       <h1>Sewa Mobil<br>dengan Driver</h1>
@@ -495,12 +551,15 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:26px 0}
 </main>
 <a class="fab" id="fab" href="https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20sewa%20mobil." target="_blank" rel="noopener">Tanya via WhatsApp</a>
 <script>
-const T={"driver":"https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20sewa%20mobil%20dengan%20driver.","lepas-kunci":"https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20sewa%20mobil%20lepas%20kunci.","paket-wisata":"https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20paket%20wisata."};
-function show(t){document.querySelectorAll('.tab').forEach(s=>s.classList.toggle('on',s.id===t));
+const T={"beranda":"https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya.","driver":"https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20sewa%20mobil%20dengan%20driver.","lepas-kunci":"https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20sewa%20mobil%20lepas%20kunci.","paket-wisata":"https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20paket%20wisata."};
+function show(){const h=location.hash.slice(1),t=T[h]?h:'beranda';
+document.querySelectorAll('.tab').forEach(s=>s.classList.toggle('on',s.id===t));
 document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
-document.getElementById('fab').href=T[t].replace(/&amp;/g,'&');history.replaceState(null,'','#'+t);window.scrollTo(0,0)}
-document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.t));
-if(T[location.hash.slice(1)])show(location.hash.slice(1));
+document.body.classList.toggle('di-beranda',t==='beranda');
+document.getElementById('fab').href=T[t];window.scrollTo(0,0)}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.t});
+window.addEventListener('hashchange',show);
+show();
 </script>
 </body>
 </html>
