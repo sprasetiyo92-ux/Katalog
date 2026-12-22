@@ -26,7 +26,7 @@ nav{display:flex;gap:28px;max-width:1080px;margin:14px auto 0}
 nav button{background:none;border:0;color:#C9C4BB;font:700 11px Lato,sans-serif;letter-spacing:.2em;text-transform:uppercase;padding:10px 0 12px;border-bottom:2px solid transparent;cursor:pointer}
 nav button.on{color:#fff;border-color:var(--gold)}
 main{max-width:1080px;margin:0 auto;padding:0 16px 120px}
-.tab{display:none}.tab.on{display:block}
+.tab{display:none;scroll-margin-top:300px}.tab.on{display:block}
 .hero{background:var(--ink);color:#fff;margin:0 -16px;padding:34px 24px 10px;text-align:left;overflow:hidden}
 .eyebrow{color:var(--gold);font:700 11px Lato;letter-spacing:.3em;text-transform:uppercase}
 .eyebrow:after{content:"";display:block;width:60px;height:1px;background:var(--gold);margin:12px 0 18px}
@@ -69,6 +69,12 @@ h3{font-family:"DM Serif Display",serif;font-weight:400;font-size:22px;line-heig
 .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
 .links a{border:1px solid #3a3a3a;color:#fff;text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:10px 14px}
 .links a:hover{border-color:var(--gold)}
+.cadangan{border-top:1px solid #3a3a3a;margin-top:14px;padding-top:14px}
+.cadangan b{color:#fff;font-weight:700}
+.contact .cadangan a.num{font-size:25px;display:inline-block;margin-top:4px}
+.paket{border-top:3px solid var(--gold)}
+.area{color:var(--gold);font-weight:700;font-size:10px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:6px}
+@media(max-width:480px){nav{gap:0;justify-content:space-between}nav button{letter-spacing:.1em;font-size:10.5px;white-space:nowrap}}
 footer{text-align:center;color:var(--muted);font-size:12px;padding:26px 0}
 .fab{position:fixed;right:16px;bottom:16px;left:16px;max-width:420px;margin-left:auto;background:var(--gold);color:#fff;text-decoration:none;text-align:center;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:12px;padding:15px;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:9}
 @media(min-width:700px){.hero{display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:10px;padding:46px 40px 30px;margin:0}.hero img{grid-row:1/5;grid-column:2;margin:0}main{padding:24px 24px 120px}}
@@ -77,7 +83,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:26px 0}
 <body>
 <header>
   <div class="brand"><img src="logo.png" alt=""><div><b>PT. GANTENGNYAJATIM GROUP INDONESIA</b><small>Melayani melebihi harapan</small></div></div>
-  <nav><button data-t="driver" class="on">Mobil + Driver</button><button data-t="lepas-kunci">Lepas Kunci</button></nav>
+  <nav><button data-t="driver" class="on">Mobil + Driver</button><button data-t="lepas-kunci">Lepas Kunci</button><button data-t="paket-wisata">Paket Wisata</button></nav>
 </header>
 <main>
 
@@ -376,10 +382,96 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:26px 0}
     </div>
     <div class="infos"><div class='info'><h4>Harga</h4><ul><li>Harga sewa per hari, termasuk mobil saja.</li><li>Belum termasuk BBM, tol, dan parkir.</li></ul></div><div class='info'><h4>Butuh driver?</h4><ul><li>Kami juga melayani sewa mobil dengan driver, paket wisata Jawa dan Bali, perjalanan dinas, ziarah wali, dan event organizer.</li></ul></div><div class='info'><h4>Cara pesan</h4><ol class='steps'><li><span>01</span>Pilih unit, lalu klik Pesan via WhatsApp.</li><li><span>02</span>Kirim tanggal, lama sewa, dan foto dokumen jaminan.</li><li><span>03</span>Kami kirim konfirmasi dan jadwal serah terima mobil.</li></ol></div></div>
   </section>
+  <section id="paket-wisata" class="tab">
+    <div class="hero">
+      <p class="eyebrow">Katalog 2027</p>
+      <h1>Paket<br>Wisata</h1>
+      <p class="lead">Malang, Bromo, Jogja, sampai ziarah wali. Kirim tanggal dan jumlah orang, kami bantu hitung harganya.</p>
+      <img src="foto/premio.webp" alt="">
+    </div>
+    <div class="grid">
+      <article class="card paket">
+        <div class="body">
+          <p class="area">Malang Raya</p>
+          <h3>Kota Batu dan Malang</h3>
+          <ul class="notes"><li>Wisata di Kota Batu dan Malang.</li></ul>
+          <div class="price"><span class="from">Harga</span><b>Tanya admin</b></div>
+          <a class="btn" href="https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20paket%20wisata%20Kota%20Batu%20dan%20Malang.%20Tanggal%3A%20...%20Jumlah%20orang%3A%20..." target="_blank" rel="noopener">Tanya via WhatsApp</a>
+        </div>
+      </article>
+      <article class="card paket">
+        <div class="body">
+          <p class="area">Jawa Timur</p>
+          <h3>Bromo</h3>
+          <ul class="notes"><li>Wisata kawasan Gunung Bromo.</li></ul>
+          <div class="price"><span class="from">Harga</span><b>Tanya admin</b></div>
+          <a class="btn" href="https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20paket%20wisata%20Bromo.%20Tanggal%3A%20...%20Jumlah%20orang%3A%20..." target="_blank" rel="noopener">Tanya via WhatsApp</a>
+        </div>
+      </article>
+      <article class="card paket">
+        <div class="body">
+          <p class="area">Lumajang</p>
+          <h3>Tumpak Sewu</h3>
+          <ul class="notes"><li>Wisata air terjun Tumpak Sewu.</li></ul>
+          <div class="price"><span class="from">Harga</span><b>Tanya admin</b></div>
+          <a class="btn" href="https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20paket%20wisata%20Tumpak%20Sewu.%20Tanggal%3A%20...%20Jumlah%20orang%3A%20..." target="_blank" rel="noopener">Tanya via WhatsApp</a>
+        </div>
+      </article>
+      <article class="card paket">
+        <div class="body">
+          <p class="area">Jawa Timur</p>
+          <h3>Bromo, Ijen, Tumpak Sewu</h3>
+          <ul class="notes"><li>Tiga tujuan dalam satu perjalanan.</li></ul>
+          <div class="price"><span class="from">Harga</span><b>Tanya admin</b></div>
+          <a class="btn" href="https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20paket%20wisata%20Bromo%2C%20Ijen%2C%20Tumpak%20Sewu.%20Tanggal%3A%20...%20Jumlah%20orang%3A%20..." target="_blank" rel="noopener">Tanya via WhatsApp</a>
+        </div>
+      </article>
+      <article class="card paket">
+        <div class="body">
+          <p class="area">Jawa Tengah dan DIY</p>
+          <h3>Jogja - Solo</h3>
+          <ul class="notes"><li>Wisata Jogja dan Solo.</li></ul>
+          <div class="price"><span class="from">Harga</span><b>Tanya admin</b></div>
+          <a class="btn" href="https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20paket%20wisata%20Jogja%20-%20Solo.%20Tanggal%3A%20...%20Jumlah%20orang%3A%20..." target="_blank" rel="noopener">Tanya via WhatsApp</a>
+        </div>
+      </article>
+      <article class="card paket">
+        <div class="body">
+          <p class="area">Jawa Tengah dan DIY</p>
+          <h3>Jogja - Dieng</h3>
+          <ul class="notes"><li>Wisata Jogja dan dataran tinggi Dieng.</li></ul>
+          <div class="price"><span class="from">Harga</span><b>Tanya admin</b></div>
+          <a class="btn" href="https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20paket%20wisata%20Jogja%20-%20Dieng.%20Tanggal%3A%20...%20Jumlah%20orang%3A%20..." target="_blank" rel="noopener">Tanya via WhatsApp</a>
+        </div>
+      </article>
+      <article class="card paket">
+        <div class="body">
+          <p class="area">Jawa Tengah dan DIY</p>
+          <h3>Jogja - Semarang</h3>
+          <ul class="notes"><li>Wisata Jogja dan Semarang.</li></ul>
+          <div class="price"><span class="from">Harga</span><b>Tanya admin</b></div>
+          <a class="btn" href="https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20paket%20wisata%20Jogja%20-%20Semarang.%20Tanggal%3A%20...%20Jumlah%20orang%3A%20..." target="_blank" rel="noopener">Tanya via WhatsApp</a>
+        </div>
+      </article>
+      <article class="card paket">
+        <div class="body">
+          <p class="area">Ziarah wali</p>
+          <h3>Wisata Religi Wali 5</h3>
+          <ul class="notes"><li>Tujuan ziarah lain juga bisa ditanyakan.</li></ul>
+          <div class="price"><span class="from">Harga</span><b>Tanya admin</b></div>
+          <a class="btn" href="https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20paket%20wisata%20Wisata%20Religi%20Wali%205.%20Tanggal%3A%20...%20Jumlah%20orang%3A%20..." target="_blank" rel="noopener">Tanya via WhatsApp</a>
+        </div>
+      </article>
+    </div>
+  </section>
   <div class="contact">
     <p class="eyebrow">Reservasi &amp; informasi</p>
     <a class="num" href="https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20sewa%20mobil." target="_blank" rel="noopener">0853 3609 2066</a>
     <p>WhatsApp, setiap hari. Jl. Joyo Agung No. 103, Kota Malang</p>
+    <div class="cadangan">
+      <p>Nomor utama tidak bisa dihubungi? Hubungi customer service kami, <b>Dzulfiqar</b>:</p>
+      <a class="num" href="https://wa.me/6282255194689?text=Halo%20Dzulfiqar%2C%20saya%20mau%20tanya%20layanan%20GantengnyaJatim." target="_blank" rel="noopener">0822 5519 4689</a>
+    </div>
     <div class="links">
       <a href="https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20sewa%20mobil." target="_blank" rel="noopener">WhatsApp</a>
       <a href="https://www.instagram.com/gantengnyajatimgroup/" target="_blank" rel="noopener">Instagram @gantengnyajatimgroup</a>
@@ -390,12 +482,12 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:26px 0}
 </main>
 <a class="fab" id="fab" href="https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20sewa%20mobil." target="_blank" rel="noopener">Tanya via WhatsApp</a>
 <script>
-const T={"driver":"https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20sewa%20mobil%20dengan%20driver.","lepas-kunci":"https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20sewa%20mobil%20lepas%20kunci."};
+const T={"driver":"https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20sewa%20mobil%20dengan%20driver.","lepas-kunci":"https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20sewa%20mobil%20lepas%20kunci.","paket-wisata":"https://wa.me/6285336092066?text=Halo%20GantengnyaJatim%2C%20saya%20mau%20tanya%20paket%20wisata."};
 function show(t){document.querySelectorAll('.tab').forEach(s=>s.classList.toggle('on',s.id===t));
 document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
 document.getElementById('fab').href=T[t].replace(/&amp;/g,'&');history.replaceState(null,'','#'+t);window.scrollTo(0,0)}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.t));
-if(location.hash==='#lepas-kunci')show('lepas-kunci');
+if(T[location.hash.slice(1)])show(location.hash.slice(1));
 </script>
 </body>
 </html>
