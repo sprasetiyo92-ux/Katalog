@@ -41,11 +41,14 @@ isi = {
     'SOSMED': ''.join(f'<a target="_blank" rel="noopener" href="{e(s["url"])}">{e(s["nama"])}<span>{e(s["akun"])}</span></a>' for s in sos),
     'SAMEAS': json.dumps([s['url'] for s in sos]),
     'WATANYA': wa('saya mau tanya.'),
+    'WAKANTOR': wa('saya mau minta surat penawaran untuk perusahaan.\nNama perusahaan: \nTanggal: \nRute: \nJumlah penumpang: '),
+    'WAEO': wa('saya mau tanya event organizer.'),
+    'NUNIT': len(drv['unit']), 'NPAKET': len(pk),
     'MINDRIVER': rp(min(u['harga'] for u in drv['unit'])), 'MINLEPAS': rp(min(u['harga'] for u in lk['unit'])),
 }
 t = open('template.html', encoding='utf-8').read()
 for k, v in isi.items():
-    t = t.replace('{{' + k + '}}', v)
+    t = t.replace('{{' + k + '}}', str(v))
 assert '{{' not in t, re.findall(r'\{\{\w+', t)
 open('index.html', 'w', encoding='utf-8').write(t)
 print('index.html', len(t))
