@@ -1,0 +1,112 @@
+{
+ "unit": [
+  {
+   "nama": "Honda Brio",
+   "spek": "5 kursi",
+   "harga": 600000,
+   "foto": "brio"
+  },
+  {
+   "nama": "Toyota Avanza",
+   "spek": "7 kursi",
+   "harga": 650000,
+   "foto": "avanza"
+  },
+  {
+   "nama": "Avanza FWD",
+   "spek": "7 kursi",
+   "harga": 700000,
+   "foto": "avanza_fwd"
+  },
+  {
+   "nama": "Suzuki XL7 / Ertiga",
+   "spek": "7 kursi",
+   "harga": 700000,
+   "foto": "xl7"
+  },
+  {
+   "nama": "Toyota Rush TRD",
+   "spek": "7 kursi",
+   "harga": 700000,
+   "foto": "rush"
+  },
+  {
+   "nama": "Mitsubishi Xpander",
+   "spek": "7 kursi",
+   "harga": 700000,
+   "foto": "xpander"
+  },
+  {
+   "nama": "Innova Reborn",
+   "spek": "7 kursi",
+   "harga": 800000,
+   "foto": "reborn"
+  },
+  {
+   "nama": "Innova Venturer",
+   "spek": "7 kursi",
+   "harga": 1000000,
+   "foto": "venturer"
+  },
+  {
+   "nama": "Innova Zenix G",
+   "spek": "7 kursi",
+   "harga": 1000000,
+   "foto": "zenix_g"
+  },
+  {
+   "nama": "Innova Zenix V",
+   "spek": "7 kursi",
+   "harga": 1250000,
+   "foto": "zenix_v"
+  },
+  {
+   "nama": "Zenix Q Modellista",
+   "spek": "7 kursi",
+   "harga": 1750000,
+   "foto": "zenix_q"
+  },
+  {
+   "nama": "Fortuner VRZ",
+   "spek": "7 kursi",
+   "harga": 1600000,
+   "foto": "fortuner"
+  },
+  {
+   "nama": "Pajero Sport",
+   "spek": "7 kursi",
+   "harga": 1600000,
+   "foto": "pajero"
+  },
+  {
+   "nama": "Alphard Facelift",
+   "spek": "7 kursi",
+   "harga": 2700000,
+   "foto": "alphard"
+  },
+  {
+   "nama": "Alphard HEV",
+   "spek": "7 kursi",
+   "harga": 3000000,
+   "foto": "alphard_hev"
+  },
+  {
+   "nama": "Hiace Commuter",
+   "spek": "14 kursi",
+   "harga": 1200000,
+   "foto": "commuter"
+  },
+  {
+   "nama": "Hiace Premio",
+   "spek": "13 kursi",
+   "harga": 1400000,
+   "foto": "premio"
+  },
+  {
+   "nama": "Hiace Premio Luxury",
+   "spek": "Kursi captain, interior mewah",
+   "harga": 1900000,
+   "foto": "premio_lux"
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+[
+ {
+  "nama": "Kota Batu dan Malang",
+  "area": "Malang Raya",
+  "spek": "1 hari · Minimal 6 orang",
+  "harga": 365000,
+  "rinci": [
+   [
+    "Tujuan",
+    "Coban Rondo dan Museum Angkut",
+    true
+   ],
+   [
+    "Transportasi",
+    "Mobil, driver, BBM, parkir",
+    true
+   ],
+   [
+    "Inap",
+    "Tanpa inap",
+    false
+   ],
+   [
+    "Tiket masuk",
+    "Termasuk, untuk 2 tujuan di atas",
+    true
+   ],
+   [
+    "Pemandu",
+    "Tidak termasuk",
+    false
+   ],
+   [
+    "Makan",
+    "Tidak termasuk",
+    false
+   ],
+   [
+    "Biaya lain",
+    "Wahana tambahan dan belanja bayar sendiri",
+    false
+   ]
+  ]
+ },
+ {
+  "nama": "Bromo",
+  "area": "Jawa Timur",
+  "spek": "1 hari · Minimal 5 orang",
+  "harga": 350000,
+  "rinci": [
+   [
+    "Tujuan",
+    "Sunrise, kawah, dan lautan pasir Bromo",
+    true
+   ],
+   [
+    "Transportasi",
+    "Antar jemput Malang, driver, BBM, parkir",
+    true
+   ],
+   [
+    "Inap",
+    "Tanpa inap, berangkat tengah malam",
+    false
+   ],
+   [
+    "Tiket masuk",
+    "Termasuk tiket kawasan Bromo",
+    true
+   ],
+   [
+    "Jeep",
+    "Termasuk, 1 jeep untuk 5 orang",
+    true
+   ],
+   [
+    "Pemandu",
+    "Tidak termasuk",
+    false
+   ],
+   [
+    "Makan",
+    "Tidak termasuk",
+    false
+   ],
+   [
+    "Biaya lain",
+    "Sewa kuda dan jaket bayar sendiri",
+    false
+   ]
+  ]
+ },
+ {
+  "nama": "Tumpak Sewu",
+  "area": "Lumajang",
+  "spek": "1 hari · Minimal 6 orang",
+  "harga": 315000,
+  "rinci": [
+   [
+    "Tujuan",
+    "Air terjun Tumpak Sewu, Lumajang",
+    true
+   ],
+   [
+    "Transportasi",
+    "Mobil, driver, BBM, parkir",
+    true
+   ],
+   [
+    "Inap",
+    "Tanpa inap",
+    false
+   ],
+   [
+    "Tiket masuk",
+    "Termasuk tiket Tumpak Sewu",
+    true
+   ],
+   [
+    "Pemandu",
+    "Termasuk pemandu lokal",
+    true
+   ],
+   [
+    "Makan",
+    "Tidak termasuk",
+    false
+   ],
+   [
+    "Biaya lain",
+    "Pengeluaran pribadi bayar sendiri",
+    false
+   ]
+  ]
+ },
+ {
+  "nama": "Bromo, Ijen, Tumpak Sewu",
+  "area": "Jawa Timur",
+  "spek": "3 hari 2 malam · Minimal 6 orang",
+  "harga": 1690000,
+  "rinci": [
+   [
+    "Tujuan",
+    "Tumpak Sewu, Bromo, Kawah Ijen",
+    true
+   ],
+   [
+    "Transportasi",
+    "Mobil, driver, BBM, parkir",
+    true
+   ],
+   [
+    "Inap",
+    "2 malam: 1 malam homestay di Bromo, 1 malam hotel dekat Ijen, 1 kamar berdua",
+    true
+   ],
+   [
+    "Tiket masuk",
+    "Termasuk, untuk 3 tujuan di atas",
+    true
+   ],
+   [
+    "Jeep",
+    "Termasuk jeep Bromo",
+    true
+   ],
+   [
+    "Pemandu",
+    "Termasuk pemandu lokal Tumpak Sewu dan Ijen",
+    true
+   ],
+   [
+    "Makan",
+    "Tidak termasuk",
+    false
+   ],
+   [
+    "Biaya lain",
+    "Sewa kuda, masker gas, dan troli Ijen bayar sendiri",
+    false
+   ]
+  ]
+ },
+ {
+  "nama": "Jogja - Solo",
+  "area": "Jawa Tengah dan DIY",
+  "spek": "3 hari 2 malam · Minimal 6 orang",
+  "harga": 1950000,
+  "rinci": [
+   [
+    "Tujuan",
+    "Candi Prambanan, Malioboro, Keraton Solo, Masjid Sheikh Zayed",
+    true
+   ],
+   [
+    "Transportasi",
+    "Mobil dari Malang PP, driver, BBM, tol, parkir",
+    true
+   ],
+   [
+    "Inap",
+    "2 malam, hotel bintang 2, 1 kamar berdua",
+    true
+   ],
+   [
+    "Tiket masuk",
+    "Termasuk, untuk tujuan di atas",
+    true
+   ],
+   [
+    "Pemandu",
+    "Tidak termasuk",
+    false
+   ],
+   [
+    "Makan",
+    "Tidak termasuk",
+    false
+   ],
+   [
+    "Biaya lain",
+    "Pengeluaran pribadi bayar sendiri",
+    false
+   ]
+  ]
+ },
+ {
+  "nama": "Jogja - Dieng",
+  "area": "Jawa Tengah dan DIY",
+  "spek": "3 hari 2 malam · Minimal 6 orang",
+  "harga": 2050000,
+  "rinci": [
+   [
+    "Tujuan",
+    "Candi Prambanan, Malioboro, Candi Arjuna, Kawah Sikidang, Telaga Warna",
+    true
+   ],
+   [
+    "Transportasi",
+    "Mobil dari Malang PP, driver, BBM, tol, parkir",
+    true
+   ],
+   [
+    "Inap",
+    "2 malam, hotel bintang 2 atau homestay, 1 kamar berdua",
+    true
+   ],
+   [
+    "Tiket masuk",
+    "Termasuk, untuk tujuan di atas",
+    true
+   ],
+   [
+    "Pemandu",
+    "Tidak termasuk",
+    false
+   ],
+   [
+    "Makan",
+    "Tidak termasuk",
+    false
+   ],
+   [
+    "Biaya lain",
+    "Pengeluaran pribadi bayar sendiri",
+    false
+   ]
+  ]
+ },
+ {
+  "nama": "Jogja - Semarang",
+  "area": "Jawa Tengah dan DIY",
+  "spek": "3 hari 2 malam · Minimal 6 orang",
+  "harga": 2050000,
+  "rinci": [
+   [
+    "Tujuan",
+    "Candi Prambanan, Malioboro, Lawang Sewu, Kota Lama",
+    true
+   ],
+   [
+    "Transportasi",
+    "Mobil dari Malang PP, driver, BBM, tol, parkir",
+    true
+   ],
+   [
+    "Inap",
+    "2 malam, hotel bintang 2, 1 kamar berdua",
+    true
+   ],
+   [
+    "Tiket masuk",
+    "Termasuk, untuk tujuan di atas",
+    true
+   ],
+   [
+    "Pemandu",
+    "Tidak termasuk",
+    false
+   ],
+   [
+    "Makan",
+    "Tidak termasuk",
+    false
+   ],
+   [
+    "Biaya lain",
+    "Pengeluaran pribadi bayar sendiri",
+    false
+   ]
+  ]
+ },
+ {
+  "nama": "Wisata Religi Wali 5",
+  "area": "Ziarah wali",
+  "spek": "1 hari · Minimal 12 orang",
+  "harga": 165000,
+  "rinci": [
+   [
+    "Tujuan",
+    "Makam Sunan Ampel, Maulana Malik Ibrahim, Sunan Giri, Sunan Drajat, Sunan Bonang",
+    true
+   ],
+   [
+    "Transportasi",
+    "Hiace, driver, BBM, tol",
+    true
+   ],
+   [
+    "Inap",
+    "Tanpa inap",
+    false
+   ],
+   [
+    "Tiket masuk",
+    "Tidak termasuk (bila ada)",
+    false
+   ],
+   [
+    "Pemandu",
+    "Tidak termasuk",
+    false
+   ],
+   [
+    "Makan",
+    "Tidak termasuk",
+    false
+   ],
+   [
+    "Biaya lain",
+    "Parkir, becak atau ojek di area makam bayar sendiri",
+    false
+   ]
+  ]
+ }
+]

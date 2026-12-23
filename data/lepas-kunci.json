@@ -1,0 +1,109 @@
+{
+ "unit": [
+  {
+   "nama": "Honda Brio",
+   "spek": "Bensin • 5 kursi • Manual",
+   "harga": 275000,
+   "foto": "brio"
+  },
+  {
+   "nama": "Toyota Avanza",
+   "spek": "Bensin • 7 kursi • Manual",
+   "harga": 275000,
+   "foto": "avanza"
+  },
+  {
+   "nama": "Avanza FWD Manual",
+   "spek": "Bensin • 7 kursi • Manual",
+   "harga": 325000,
+   "foto": "avanza_fwd_mt"
+  },
+  {
+   "nama": "Avanza FWD Matic",
+   "spek": "Bensin • 7 kursi • Matic",
+   "harga": 375000,
+   "foto": "avanza_fwd"
+  },
+  {
+   "nama": "Suzuki XL7 / Ertiga",
+   "spek": "Bensin • 7 kursi • Matic",
+   "harga": 375000,
+   "foto": "xl7"
+  },
+  {
+   "nama": "Toyota Rush TRD",
+   "spek": "Bensin • 7 kursi • Matic",
+   "harga": 375000,
+   "foto": "rush"
+  },
+  {
+   "nama": "Mitsubishi Xpander",
+   "spek": "Bensin • 7 kursi • Matic",
+   "harga": 375000,
+   "foto": "xpander"
+  },
+  {
+   "nama": "Innova Reborn Manual",
+   "spek": "Diesel • 7 kursi • Manual",
+   "harga": 450000,
+   "foto": "reborn_mt"
+  },
+  {
+   "nama": "Innova Reborn Matic",
+   "spek": "Diesel • 7 kursi • Matic",
+   "harga": 500000,
+   "foto": "reborn"
+  }
+ ],
+ "persyaratan": [
+  {
+   "judul": "Dokumen jaminan (asli)",
+   "isi": [
+    "KTP penyewa yang masih berlaku, data dan foto terbaca jelas.",
+    "SIM A dan SIM C asli atas nama penyewa, berlaku selama masa sewa dan sesuai dengan KTP.",
+    "Satu dokumen pendukung: KTM, KK, NPWP, kartu BPJS, kartu pegawai, atau paspor.",
+    "Penyewa domisili Malang: sepeda motor beserta STNK asli sebagai jaminan.",
+    "Penyewa luar kota: bukti tiket perjalanan (pesawat, kereta, atau bus) dan bukti pemesanan hotel.",
+    "Nomor HP dan akun media sosial aktif untuk verifikasi."
+   ]
+  },
+  {
+   "judul": "Pemesanan dan pembayaran",
+   "isi": [
+    "Kirim foto dokumen, tanggal dan jam sewa, lama sewa, serta tujuan lewat WhatsApp.",
+    "Data penyewa kami verifikasi lebih dulu. Kami berhak menolak pemesanan bila data tidak sesuai.",
+    "Pemesanan dianggap pasti setelah uang muka diterima. Pelunasan paling lambat saat serah terima mobil.",
+    "Pembatalan kurang dari 24 jam sebelum jadwal sewa, uang muka tidak dapat dikembalikan."
+   ]
+  },
+  {
+   "judul": "Serah terima dan pengembalian",
+   "isi": [
+    "Penyewa datang sendiri membawa dokumen asli saat serah terima.",
+    "Kondisi mobil, kelengkapan, dan posisi BBM dicek dan difoto bersama sebelum mobil dibawa.",
+    "Mobil dikembalikan tepat waktu, bersih, dengan posisi BBM sama seperti saat diterima.",
+    "Keterlambatan dikenakan biaya per jam. Terlambat lebih dari 5 jam dihitung tambahan satu hari sewa.",
+    "Perpanjangan sewa wajib dikabarkan lewat WhatsApp sebelum waktu sewa habis."
+   ]
+  },
+  {
+   "judul": "Ketentuan pemakaian",
+   "isi": [
+    "Harga sewa per hari untuk pemakaian area Malang dan Batu. Pemakaian ke luar kota wajib disampaikan saat memesan dan dapat dikenakan biaya tambahan.",
+    "Mobil hanya boleh dikemudikan oleh penyewa yang terdaftar.",
+    "Dilarang menyewakan ulang, menggadaikan, memindahtangankan, atau memakai mobil untuk balapan, angkutan barang, dan kegiatan melanggar hukum.",
+    "Dilarang merokok (termasuk rokok elektrik) dan membawa hewan peliharaan di dalam mobil.",
+    "BBM, tol, parkir, serta tilang termasuk tilang elektronik (ETLE) selama masa sewa ditanggung penyewa."
+   ]
+  },
+  {
+   "judul": "Kerusakan dan kecelakaan",
+   "isi": [
+    "Segera hubungi kami bila terjadi kerusakan, kecelakaan, atau kehilangan. Jangan memperbaiki mobil di bengkel sendiri tanpa izin.",
+    "Biaya perbaikan akibat kelalaian penyewa, termasuk hari mobil tidak dapat disewakan selama perbaikan, ditanggung penyewa.",
+    "Kehilangan mobil atau perlengkapannya selama masa sewa menjadi tanggung jawab penyewa."
+   ]
+  }
+ ],
+ "sub": "Siapkan dokumen berikut sebelum memesan. Dokumen jaminan asli kami simpan selama masa sewa dan dikembalikan saat mobil diserahkan kembali."
+}
