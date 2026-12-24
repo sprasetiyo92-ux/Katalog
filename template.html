@@ -1,19 +1,20 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="{{LANG}}">
 <head>
 <meta charset="utf-8">
 <script>if(location.protocol==="http:"&&/gantengnyajatim\.com$/.test(location.hostname))location.replace("https:"+location.href.slice(5))</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>GantengnyaJatim - Sewa mobil dan paket wisata Malang</title>
 <meta name="description" content="Sewa mobil di Malang dengan driver mulai {{MINDRIVER}} per hari, lepas kunci mulai {{MINLEPAS}} per hari, dan paket wisata Bromo, Batu, Jogja. Pesan lewat WhatsApp.">
-<link rel="canonical" href="https://gantengnyajatim.com/">
+<link rel="canonical" href="{{URL}}">
+<link rel="alternate" hreflang="id" href="https://gantengnyajatim.com/"><link rel="alternate" hreflang="en" href="https://gantengnyajatim.com/en/"><link rel="alternate" hreflang="x-default" href="https://gantengnyajatim.com/">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://gantengnyajatim.com/">
+<meta property="og:url" content="{{URL}}">
 <meta property="og:title" content="GantengnyaJatim - Sewa mobil dan paket wisata Malang">
 <meta property="og:description" content="Pilih mobil atau paket wisata, lihat harganya, lalu pesan lewat WhatsApp.">
 <meta property="og:image" content="https://gantengnyajatim.com/foto/zenix_q.webp">
 <meta name="theme-color" content="#ffffff">
-<link rel="icon" href="logo.png"><link rel="apple-touch-icon" href="logo.png">
+<link rel="icon" href="/logo.png"><link rel="apple-touch-icon" href="/logo.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRental","name":"PT. GantengnyaJatim Group Indonesia","url":"https://gantengnyajatim.com/","telephone":"+6285336092066","address":{"@type":"PostalAddress","streetAddress":"Jl. Joyo Agung No. 103, Merjosari, Lowokwaru","addressLocality":"Malang","addressRegion":"Jawa Timur","postalCode":"65144","addressCountry":"ID"},"sameAs":{{SAMEAS}}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -35,10 +36,10 @@ h3{font-size:18px;line-height:1.25}
 .band{padding-block:clamp(44px,6vw,80px)}
 
 header{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line)}
-header .isi{display:flex;align-items:center;gap:26px;height:64px}
+header .isi{display:flex;align-items:center;gap:12px;height:64px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:17px;margin-right:auto}
 .logo img{width:34px;height:34px}
-header nav{display:none;gap:26px}
+header nav{display:none;gap:22px;margin-right:8px}
 header nav a{text-decoration:none;padding:12px 0}
 header nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .wa,.garis{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;border-radius:8px;border:0;font:700 16px "Plus Jakarta Sans",sans-serif;cursor:pointer}
@@ -138,6 +139,7 @@ header .wa{display:none}
 .daftar{grid-template-columns:repeat(3,1fr)}.pakets{grid-template-columns:repeat(3,1fr)}.lagi{width:auto;margin-inline:auto}
 .dua{grid-template-columns:1fr 1fr;gap:70px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.apung{transition:none}}
+.bahasa{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}.bahasa>*{display:grid;place-items:center;min-width:42px;height:44px;font-weight:700;font-size:15px;text-decoration:none}.bahasa [aria-current]{background:var(--ink);color:#fff}.bahasa a:hover{background:var(--soft)}.logo img,.bahasa,.menu{flex-shrink:0}@media(max-width:399px){header .isi{gap:6px}.logo{font-size:15px;gap:7px}.bahasa>*{min-width:36px}}
 .menu{position:relative}.menu summary{list-style:none;text-decoration:none;display:grid;place-items:center;width:46px;height:46px;padding:0}.menu summary::-webkit-details-marker{display:none}
 .menu ul{position:absolute;right:0;top:55px;width:min(290px,86vw);background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 30px #17191c2e;padding:8px 18px}
 .menu a{display:block;padding:13px 0;text-decoration:none;font-weight:600;border-bottom:1px solid var(--line)}.menu li:last-child a{border:0}
@@ -159,9 +161,10 @@ header .wa{display:none}
 </head>
 <body>
 <header><div class="isi">
-<a class="logo" href="#atas"><img src="logo-gelap.png" alt="" width="34" height="34">GantengnyaJatim</a>
+<a class="logo" href="#atas"><img src="/logo-gelap.png" alt="" width="34" height="34">GantengnyaJatim</a>
 <nav aria-label="Menu utama"><a href="#layanan">Layanan</a><a href="#mobil">Armada</a><a href="#paket-wisata">Paket wisata</a><a href="#perusahaan">Perusahaan</a><a href="#tentang">Tentang kami</a><a href="#kontak">Kontak</a></nav>
 <a class="wa" target="_blank" rel="noopener" href="{{WATANYA}}">WhatsApp</a>
+<div class="bahasa" role="group" aria-label="Bahasa / Language">{{BAHASA}}</div>
 <details class="menu" id="menu"><summary aria-label="Buka menu"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 7h20M3 13h20M3 19h20"/></svg></summary><ul><li><a href="#layanan">Layanan</a></li><li><a href="#mobil">Armada</a></li><li><a href="#paket-wisata">Paket wisata</a></li><li><a href="#perusahaan">Perusahaan</a></li><li><a href="#tentang">Tentang kami</a></li><li><a href="#cara">Cara pesan</a></li><li><a href="#kontak">Kontak</a></li></ul></details>
 </div></header>
 
@@ -170,7 +173,7 @@ header .wa{display:none}
 <div class="isi">
 <div><h1>Sewa mobil dan paket wisata di Malang</h1>
 <p>Untuk keluarga, rombongan, dan perusahaan. Lihat harganya, lalu pesan lewat WhatsApp.</p></div>
-<div class="armada"><img src="foto/premio.webp" alt="Toyota Hiace Premio"><img src="foto/alphard.webp" alt="Toyota Alphard"><img src="foto/zenix_q.webp" alt="Toyota Innova Zenix"></div>
+<div class="armada"><img src="/foto/premio.webp" alt="Toyota Hiace Premio"><img src="/foto/alphard.webp" alt="Toyota Alphard"><img src="/foto/zenix_q.webp" alt="Toyota Innova Zenix"></div>
 <form class="cari" id="cari">
 <fieldset class="pilih"><legend hidden>Layanan</legend>
 <label><input type="radio" name="jenis" value="driver" checked>Dengan driver</label>
@@ -264,41 +267,42 @@ header .wa{display:none}
 
 <script>
 {
+const T={{TEKS}};
 const $=i=>document.getElementById(i), semua=s=>[...document.querySelectorAll(s)];
-const WA="https://wa.me/6285336092066?text=", rp=n=>"Rp "+String(n).replace(/\B(?=(\d{3})+$)/g,".");
+const WA="https://wa.me/6285336092066?text=", rp=n=>"Rp "+String(n).replace(/\B(?=(\d{3})+$)/g,T.titik);
 const AWAL=6; let jenis="driver", penuh=false;
-$("lama").innerHTML=Array.from({length:14},(_,i)=>`<option value="${i+1}">${i+1} hari</option>`).join("");
+$("lama").innerHTML=Array.from({length:14},(_,i)=>`<option value="${i+1}">${i+1} ${i&&T.haris||T.hari}</option>`).join("");
 const d=new Date(); $("thn").textContent=d.getFullYear();
 $("tgl").min=[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");
 const layanan=()=>document.querySelector("[name=jenis]:checked").value;
-const tanggal=()=>{const v=$("tgl").value; if(!v)return ""; const [y,m,h]=v.split("-"); return new Date(+y,m-1,+h).toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"})};
-const orang=()=>+$("orang").value, teksOrang=()=>orang()?$("orang").selectedOptions[0].text.toLowerCase()+" orang":"";
+const tanggal=()=>{const v=$("tgl").value; if(!v)return ""; const [y,m,h]=v.split("-"); return new Date(+y,m-1,+h).toLocaleDateString(T.lokal,{weekday:"long",day:"numeric",month:"long",year:"numeric"})};
+const orang=()=>+$("orang").value, teksOrang=()=>orang()?$("orang").selectedOptions[0].text.toLowerCase()+" "+T.orang:"";
 function pesan(judul,lama){
-  const b=["Halo GantengnyaJatim, saya mau pesan:",judul];
-  if(tanggal())b.push("Tanggal: "+tanggal());
-  if(lama)b.push("Lama sewa: "+$("lama").value+" hari");
-  if(orang())b.push("Jumlah orang: "+$("orang").selectedOptions[0].text.toLowerCase());
-  if($("tujuan").value.trim()&&lama)b.push("Tujuan: "+$("tujuan").value.trim());
+  const b=[T.halo,judul];
+  if(tanggal())b.push(T.tgl+": "+tanggal());
+  if(lama)b.push(T.lama+": "+$("lama").selectedOptions[0].text);
+  if(orang())b.push(T.jumlah+": "+$("orang").selectedOptions[0].text.toLowerCase());
+  if($("tujuan").value.trim()&&lama)b.push(T.tujuan+": "+$("tujuan").value.trim());
   return WA+encodeURIComponent(b.join("\n"));
 }
 function gambar(){
   const o=orang(), h=+$("lama").value, dr=jenis==="driver";
   const cocok=semua(".mobil").filter(m=>{
     const muat=+m.dataset.m, ok=m.dataset.j===jenis&&(!o||(muat?muat>=o:o>6&&o<99));
-    m.hidden=!ok; m.querySelector(".wa").href=pesan("Mobil: "+m.dataset.n+(dr?" (dengan driver)":" (lepas kunci)"),true);
-    const t=m.querySelector(".total"); t.hidden=h<2; t.textContent=h+" hari mulai "+rp(m.dataset.h*h); return ok});
+    m.hidden=!ok; m.querySelector(".wa").href=pesan(T.mobil+": "+m.dataset.n+(dr?T.dr:T.lk),true);
+    const t=m.querySelector(".total"); t.hidden=h<2; t.textContent=T.total.replace("#",h)+" "+rp(m.dataset.h*h); return ok});
   // Untuk rombongan kecil, mobil yang pas didahulukan karena daftar sudah urut dari yang termurah.
   cocok.forEach((m,i)=>m.hidden=!penuh&&i>=AWAL);
-  $("lagi").hidden=penuh||cocok.length<=AWAL; $("lagi").textContent="Lihat semua "+cocok.length+" mobil";
-  $("kosong").hidden=cocok.length>0; $("kosong").querySelector("a").href=pesan(dr?"Sewa mobil dengan driver":"Sewa mobil lepas kunci",true);
-  $("saring").hidden=!o||!cocok.length; $("saring").querySelector("span").textContent=cocok.length+" mobil muat untuk "+teksOrang()+".";
+  $("lagi").hidden=penuh||cocok.length<=AWAL; $("lagi").textContent=T.semua.replace("#",cocok.length);
+  $("kosong").hidden=cocok.length>0; $("kosong").querySelector("a").href=pesan(T.mobil+(dr?T.dr:T.lk),true);
+  $("saring").hidden=!o||!cocok.length; $("saring").querySelector("span").textContent=T.muat.replace("#",cocok.length)+" "+teksOrang()+".";
   $("ketDriver").hidden=!dr; $("ketLepas").hidden=dr; $("syarat").hidden=dr; $("catat").hidden=!dr;
   semua(".tab button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.j===jenis));
-  semua(".paket").forEach(p=>p.querySelector(".wa").href=pesan("Paket wisata: "+p.dataset.n,false));
+  semua(".paket").forEach(p=>p.querySelector(".wa").href=pesan(T.paket+": "+p.dataset.n,false));
 }
 function form(){
   const p=layanan()==="paket"; $("lLama").hidden=p; $("lTujuan").hidden=p;
-  $("lihat").textContent=p?"Lihat paket wisata":"Lihat mobil dan harga"; if(!p)jenis=layanan();
+  $("lihat").textContent=p?T.lihatPaket:T.lihatMobil; if(!p)jenis=layanan();
 }
 function ganti(j){jenis=j;penuh=false;document.querySelector(`[name=jenis][value=${j}]`).checked=true;form();gambar()}
 $("cari").addEventListener("input",()=>{penuh=false;form();gambar()});
@@ -312,6 +316,8 @@ addEventListener("hashchange",tuju);
 semua('a[href="#driver"],a[href="#lepas-kunci"]').forEach(a=>a.addEventListener("click",()=>setTimeout(tuju)));
 semua("#menu a").forEach(a=>a.addEventListener("click",()=>$("menu").open=false));
 form();gambar();tuju();
+// Ganti bahasa tanpa pindah dari bagian yang sedang dibuka
+semua(".bahasa a").forEach(a=>a.addEventListener("click",()=>{a.hash=location.hash}));
 const amati=new IntersectionObserver(x=>x.forEach(i=>i.target._t=i.isIntersecting)&&0||$("apung").classList.toggle("sembunyi",[$("cari"),$("kontak")].some(t=>t._t)));
 amati.observe($("cari"));amati.observe($("kontak"));
 }
