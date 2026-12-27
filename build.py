@@ -45,6 +45,8 @@ isi = {
     'WATANYA': wa('saya mau tanya.'),
     'WAKANTOR': wa('saya mau minta surat penawaran untuk perusahaan.\nNama perusahaan: \nTanggal: \nRute: \nJumlah penumpang: '),
     'WAEO': wa('saya mau tanya event organizer.'),
+    'WASAJA': wa('saya mau pesan:\nDriver: Driver saja\nMobil: \nTanggal: \nLama sewa: \nTujuan: '),
+    'MINSAJA': rp(200000),  # tarif driver saja dari Pras, 27 Des 2026
     'NUNIT': len(drv['unit']), 'NPAKET': len(pk),
     'MINDRIVER': rp(min(u['harga'] for u in drv['unit'])), 'MINLEPAS': rp(min(u['harga'] for u in lk['unit'])),
 }
@@ -103,6 +105,7 @@ def terjemah(h):
     return ''.join(bagian)
 
 PESAN_EN = [  # awalan pesan WhatsApp pada link bawaan
+    (r'saya mau pesan:\nDriver: Driver saja\n.*', 'I would like to book:\nDriver: Driver only\nCar: \nDate: \nRental length: \nDestination: '),
     (r'saya mau tanya\.', 'I have a question.'),
     (r'saya mau tanya event organizer\.', 'I would like to ask about your event organizer service.'),
     (r'saya mau tanya paket wisata (.+)\.', lambda m: f'I would like to ask about this tour: {en(m[1])}.'),
