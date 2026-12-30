@@ -9,7 +9,7 @@ e = lambda s: html.escape(str(s), quote=True)
 rp = lambda n: 'Rp ' + f'{n:,}'.replace(',', '.')
 WA = 'https://wa.me/6285336092066?text='
 wa = lambda t: e(WA + quote('Halo GantengnyaJatim, ' + t))
-drv, lk, pk, sos = J('driver'), J('lepas-kunci'), J('paket'), J('sosmed')
+drv, lk, pk, sos, crew = J('driver'), J('lepas-kunci'), J('paket'), J('sosmed'), J('crew')
 
 def mobil(u, jenis):
     m = re.search(r'(\d+) kursi', u['spek'])
@@ -47,6 +47,8 @@ isi = {
     'WAEO': wa('saya mau tanya event organizer.'),
     'WASAJA': wa('saya mau pesan:\nDriver: Driver saja\nMobil: \nTanggal: \nLama sewa: \nTujuan: '),
     'MINSAJA': rp(200000),  # tarif driver saja dari Pras, 27 Des 2026
+    # Foto crew: foto/crew/<nama huruf kecil>.webp, 480 x 600
+    'CREW': ''.join(f'<li><img src="/foto/crew/{e(n.lower())}.webp" alt="{e(n)}, crew GantengnyaJatim" loading="lazy" width="480" height="600"><b>{e(n)}</b></li>' for n in crew),
     'NUNIT': len(drv['unit']), 'NPAKET': len(pk),
     'MINDRIVER': rp(min(u['harga'] for u in drv['unit'])), 'MINLEPAS': rp(min(u['harga'] for u in lk['unit'])),
 }
@@ -62,7 +64,7 @@ TEKS = {
 SITUS = 'https://gantengnyajatim.com/'
 kamus, kurang = J('en'), []
 # Nama mobil, tempat, akun, dan alamat tidak diterjemahkan
-TETAP = {u['nama'] for u in drv['unit'] + lk['unit']} | {p['nama'] for p in pk} | {s['nama'] for s in sos} | {s['akun'] for s in sos} | {
+TETAP = {u['nama'] for u in drv['unit'] + lk['unit']} | {p['nama'] for p in pk} | {s['nama'] for s in sos} | {s['akun'] for s in sos} | set(crew) | {f'{n}, crew GantengnyaJatim' for n in crew} | {
     'GantengnyaJatim', 'WhatsApp', 'Jeep', 'Google Maps', 'PT. GantengnyaJatim Group Indonesia', 'ID', 'EN', 'Bahasa / Language',
     'Jl. Joyo Agung No. 103, Merjosari, Lowokwaru, Kota Malang 65144'}
 harga = lambda s: re.sub(r'Rp [\d.]+\d', lambda m: m[0].replace('.', ','), s)
